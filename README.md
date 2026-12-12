@@ -63,7 +63,7 @@
 
 The fastest way to reach me is through [LinkedIn](https://linkedin.com/in/omarmubaidin), [Instagram](https://instagram.com/mubx.dev), or [email](mailto:omarmubaidin@proton.me).
 
-You can also find my links and work hub at [mubx.dev/links](https://links.mubx.dev).
+You can also find my links and work hub at [links.mubx.dev](https://links.mubx.dev).
 
 ---
 
