@@ -39,6 +39,7 @@
 
 | Project | What it is | Stack |
 |---------|------------|-------|
+| [**HTU Bridge**](https://github.com/Omarmubx7/htu-bridge) | Open-source Chrome/Firefox extension that gives students' own AI access to HTU eLearning content, with course context attached (MIT) | JavaScript, Python, Node.js |
 | [**MUBXAI**](https://github.com/Omarmubx7/htuai) | AI-powered course tracker for HTU students | TypeScript, Next.js |
 | [**mubxbot**](https://github.com/Omarmubx7/mubxbot) | Automation and bot-based experimentation project | JavaScript |
 | [**java-projects**](https://github.com/Omarmubx7/java-projects) | Practice and implementation of data structures and algorithms | Java |
